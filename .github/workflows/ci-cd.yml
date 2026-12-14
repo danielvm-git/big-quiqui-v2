@@ -94,7 +94,7 @@ jobs:
       - name: Install dev tooling (gdlint, gdformat, PyYAML)
         run: pip install -r requirements-dev.txt
 
-      - uses: chickensoft-games/setup-godot@ac93246ea68518a384c1c280a496e5989341f2f6  # v2.4.0
+      - uses: chickensoft-games/setup-godot@669df51f7f4c210f0b1d58fde5dd0a1b0f031c63  # v2.4.0
         with:
           version: ${{ env.GODOT_VERSION }}
           use-dotnet: false
@@ -228,7 +228,7 @@ jobs:
             echo "::notice title=iOS export skipped::game/export_presets.cfg has no iOS preset yet (arrives with e11)."
           fi
 
-      - uses: chickensoft-games/setup-godot@ac93246ea68518a384c1c280a496e5989341f2f6  # v2.4.0
+      - uses: chickensoft-games/setup-godot@669df51f7f4c210f0b1d58fde5dd0a1b0f031c63  # v2.4.0
         if: steps.preset.outputs.enabled == 'true'
         with:
           version: ${{ env.GODOT_VERSION }}
